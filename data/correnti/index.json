@@ -1,52 +1,52 @@
 {
- "aggiornato": "2026-12-03T05:08Z",
+ "aggiornato": "2026-12-04T06:01Z",
  "dataset": "cmems_mod_med_phy-cur_anfc_4.2km_P1D-m",
  "profondita_m": 1,
  "giorni": [
   {
-   "data": "2026-12-03",
-   "file": "2026-12-03.json",
-   "vmax": 90.9
-  },
-  {
    "data": "2026-12-04",
    "file": "2026-12-04.json",
-   "vmax": 88.2
+   "vmax": 82.7
   },
   {
    "data": "2026-12-05",
    "file": "2026-12-05.json",
-   "vmax": 90.2
+   "vmax": 91.4
   },
   {
    "data": "2026-12-06",
    "file": "2026-12-06.json",
-   "vmax": 94.4
+   "vmax": 91.9
   },
   {
    "data": "2026-12-07",
    "file": "2026-12-07.json",
-   "vmax": 92.2
+   "vmax": 86.2
   },
   {
    "data": "2026-12-08",
    "file": "2026-12-08.json",
-   "vmax": 84.6
+   "vmax": 80.5
   },
   {
    "data": "2026-12-09",
    "file": "2026-12-09.json",
-   "vmax": 92.8
+   "vmax": 94.2
   },
   {
    "data": "2026-12-10",
    "file": "2026-12-10.json",
-   "vmax": 106.4
+   "vmax": 117.2
   },
   {
    "data": "2026-12-11",
    "file": "2026-12-11.json",
-   "vmax": 135.0
+   "vmax": 101.8
+  },
+  {
+   "data": "2026-12-12",
+   "file": "2026-12-12.json",
+   "vmax": 96.1
   }
  ]
 }
