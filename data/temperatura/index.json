@@ -1,66 +1,66 @@
 {
- "aggiornato": "2026-12-09T19:02Z",
+ "aggiornato": "2026-12-10T20:57Z",
  "dataset": "cmems_mod_med_phy-tem_anfc_4.2km_P1D-m",
  "profondita_m": 1,
  "giorni": [
   {
-   "data": "2026-12-09",
-   "file": "2026-12-09.json",
-   "tmin": 9.1,
-   "tmax": 24.9
-  },
-  {
    "data": "2026-12-10",
    "file": "2026-12-10.json",
-   "tmin": 8.9,
-   "tmax": 24.5
+   "tmin": 9.0,
+   "tmax": 24.3
   },
   {
    "data": "2026-12-11",
    "file": "2026-12-11.json",
-   "tmin": 8.8,
-   "tmax": 23.8
+   "tmin": 8.9,
+   "tmax": 23.6
   },
   {
    "data": "2026-12-12",
    "file": "2026-12-12.json",
-   "tmin": 8.7,
+   "tmin": 8.6,
    "tmax": 23.2
   },
   {
    "data": "2026-12-13",
    "file": "2026-12-13.json",
-   "tmin": 8.1,
+   "tmin": 8.0,
    "tmax": 22.9
   },
   {
    "data": "2026-12-14",
    "file": "2026-12-14.json",
-   "tmin": 7.5,
+   "tmin": 7.6,
    "tmax": 22.7
   },
   {
    "data": "2026-12-15",
    "file": "2026-12-15.json",
-   "tmin": 7.3,
+   "tmin": 7.2,
    "tmax": 22.6
   },
   {
    "data": "2026-12-16",
    "file": "2026-12-16.json",
-   "tmin": 6.9,
+   "tmin": 7.0,
    "tmax": 22.5
   },
   {
    "data": "2026-12-17",
    "file": "2026-12-17.json",
-   "tmin": 6.7,
+   "tmin": 6.8,
    "tmax": 22.4
   },
   {
    "data": "2026-12-18",
    "file": "2026-12-18.json",
-   "tmin": 6.8,
+   "tmin": 7.1,
+   "tmax": 22.3
+  },
+  {
+   "data": "2026-12-19",
+   "file": "2026-12-19.json",
+   "tmin": 7.9,
    "tmax": 22.3
   }
  ]
