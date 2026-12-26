@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-25T12:20Z",
+ "aggiornato": "2026-12-26T11:45Z",
  "dataset": "cmems_mod_med_phy-tem_anfc_4.2km_P1D-m",
  "profondita_m": 1,
  "giorni": [
-  {
-   "data": "2026-12-25",
-   "file": "2026-12-25.json",
-   "tmin": 7.7,
-   "tmax": 23.3
-  },
   {
    "data": "2026-12-26",
    "file": "2026-12-26.json",
@@ -62,6 +56,12 @@
    "file": "2027-01-03.json",
    "tmin": 7.4,
    "tmax": 21.1
+  },
+  {
+   "data": "2027-01-04",
+   "file": "2027-01-04.json",
+   "tmin": NaN,
+   "tmax": NaN
   }
  ]
 }
